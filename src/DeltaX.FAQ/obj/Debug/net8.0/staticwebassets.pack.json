@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "/workspaces/codespaces-blank/src/DeltaX.FAQ/wwwroot/favicon.svg",
+      "PackagePath": "staticwebassets/favicon.svg"
+    },
+    {
+      "Id": "/workspaces/codespaces-blank/src/DeltaX.FAQ/wwwroot/index.html",
+      "PackagePath": "staticwebassets/index.html"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.DetlaX.FAQ.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.DetlaX.FAQ.props",
+      "PackagePath": "build\\DetlaX.FAQ.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.DetlaX.FAQ.props",
+      "PackagePath": "buildMultiTargeting\\DetlaX.FAQ.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.DetlaX.FAQ.props",
+      "PackagePath": "buildTransitive\\DetlaX.FAQ.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

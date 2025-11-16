@@ -1,0 +1,142 @@
+nohup: ignoring input
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:5000
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /workspaces/codespaces-blank/src/DeltaX.FAQ
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5000/ - - -
+warn: Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware[3]
+      Failed to determine the https port for redirect.
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'Fallback {*path:nonfile}'
+info: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[2]
+      Sending file. Request path: '/index.html'. Physical path: '/workspaces/codespaces-blank/src/DeltaX.FAQ/wwwroot/index.html'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'Fallback {*path:nonfile}'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/index.html - 200 26913 text/html 53.8729ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5000/api/users - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'DeltaX.FAQ.Controllers.UsersController.Get (DetlaX.FAQ)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5000/api/faqs - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'DeltaX.FAQ.Controllers.FAQsController.Get (DetlaX.FAQ)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5000/api/tags - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'DeltaX.FAQ.Controllers.TagsController.Get (DetlaX.FAQ)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Get", controller = "Users"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Get() on controller DeltaX.FAQ.Controllers.UsersController (DetlaX.FAQ).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Get", controller = "Tags"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Get() on controller DeltaX.FAQ.Controllers.TagsController (DetlaX.FAQ).
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Get", controller = "FAQs"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Get(System.String, System.Nullable`1[System.Int32]) on controller DeltaX.FAQ.Controllers.FAQsController (DetlaX.FAQ).
+warn: Microsoft.EntityFrameworkCore.Query[10102]
+      The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5000/api/categories - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'DeltaX.FAQ.Controllers.CategoriesController.Get (DetlaX.FAQ)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Get", controller = "Categories"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Get() on controller DeltaX.FAQ.Controllers.CategoriesController (DetlaX.FAQ).
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (19ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."Name"
+      FROM "Categories" AS c
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (19ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT u."Id", u."Email", u."Name"
+      FROM "Users" AS u
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[DeltaX.FAQ.Models.User, DetlaX.FAQ, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[DeltaX.FAQ.Models.Category, DetlaX.FAQ, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action DeltaX.FAQ.Controllers.UsersController.Get (DetlaX.FAQ) in 1196.7941ms
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action DeltaX.FAQ.Controllers.CategoriesController.Get (DetlaX.FAQ) in 257.6166ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'DeltaX.FAQ.Controllers.CategoriesController.Get (DetlaX.FAQ)'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'DeltaX.FAQ.Controllers.UsersController.Get (DetlaX.FAQ)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/users - 200 - application/json;+charset=utf-8 1257.2313ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/categories - 200 - application/json;+charset=utf-8 278.9972ms
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT t."Id", t."Name"
+      FROM "Tags" AS t
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[DeltaX.FAQ.Models.Tag, DetlaX.FAQ, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action DeltaX.FAQ.Controllers.TagsController.Get (DetlaX.FAQ) in 1231.3541ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'DeltaX.FAQ.Controllers.TagsController.Get (DetlaX.FAQ)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/tags - 200 - application/json;+charset=utf-8 1240.5850ms
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (15ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT t."Id", t."Answer", t."CategoryId", t."CreatedById", t."Question", t."UpdatedById", c."Id", c."Name", u."Id", u."Email", u."Name", u0."Id", u0."Email", u0."Name", t0."FAQsId", t0."TagId", t0."Id", t0."Name"
+      FROM (
+          SELECT f."Id", f."Answer", f."CategoryId", f."CreatedById", f."Question", f."UpdatedById"
+          FROM "FAQs" AS f
+          LIMIT @__p_0
+      ) AS t
+      INNER JOIN "Categories" AS c ON t."CategoryId" = c."Id"
+      INNER JOIN "Users" AS u ON t."CreatedById" = u."Id"
+      LEFT JOIN "Users" AS u0 ON t."UpdatedById" = u0."Id"
+      LEFT JOIN (
+          SELECT f0."FAQsId", f0."TagId", t1."Id", t1."Name"
+          FROM "FAQTags" AS f0
+          INNER JOIN "Tags" AS t1 ON f0."TagId" = t1."Id"
+      ) AS t0 ON t."Id" = t0."FAQsId"
+      ORDER BY t."Id", c."Id", u."Id", u0."Id", t0."FAQsId", t0."TagId"
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+SelectListIterator`2[[DeltaX.FAQ.Models.FAQ, DetlaX.FAQ, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[DeltaX.FAQ.Controllers.FAQsController+FAQResponse, DetlaX.FAQ, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action DeltaX.FAQ.Controllers.FAQsController.Get (DetlaX.FAQ) in 1238.8917ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'DeltaX.FAQ.Controllers.FAQsController.Get (DetlaX.FAQ)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/faqs - 200 - application/json;+charset=utf-8 1263.0617ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://localhost:5000/api/categories - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'DeltaX.FAQ.Controllers.CategoriesController.Get (DetlaX.FAQ)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Get", controller = "Categories"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Get() on controller DeltaX.FAQ.Controllers.CategoriesController (DetlaX.FAQ).
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."Name"
+      FROM "Categories" AS c
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[DeltaX.FAQ.Models.Category, DetlaX.FAQ, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action DeltaX.FAQ.Controllers.CategoriesController.Get (DetlaX.FAQ) in 47.0184ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'DeltaX.FAQ.Controllers.CategoriesController.Get (DetlaX.FAQ)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/categories - 200 - application/json;+charset=utf-8 48.8088ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://localhost:5000/api/FAQs/suggest - application/json 35
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'DeltaX.FAQ.Controllers.FAQsController.Suggest (DetlaX.FAQ)'
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102]
+      Route matched with {action = "Suggest", controller = "FAQs"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Suggest(SuggestRequest, System.Threading.CancellationToken) on controller DeltaX.FAQ.Controllers.FAQsController (DetlaX.FAQ).
+warn: DeltaX.FAQ.Services.StubAIService[0]
+      Gemini API key not configured, returning default response
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1]
+      Executing OkObjectResult, writing value of type 'DeltaX.FAQ.Services.AIResponse'.
+info: Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105]
+      Executed action DeltaX.FAQ.Controllers.FAQsController.Suggest (DetlaX.FAQ) in 16.1604ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'DeltaX.FAQ.Controllers.FAQsController.Suggest (DetlaX.FAQ)'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://localhost:5000/api/FAQs/suggest - 200 - application/json;+charset=utf-8 20.6505ms

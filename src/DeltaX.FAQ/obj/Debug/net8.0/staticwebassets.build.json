@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "Hash": "t5RQJwQhDE9W3L+G6VtKiukgxcneLEF4VoMFdxnC9cw=",
+  "Source": "DetlaX.FAQ",
+  "BasePath": "_content/DetlaX.FAQ",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "DetlaX.FAQ/wwwroot",
+      "Source": "DetlaX.FAQ",
+      "ContentRoot": "/workspaces/codespaces-blank/src/DeltaX.FAQ/wwwroot/",
+      "BasePath": "_content/DetlaX.FAQ",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/workspaces/codespaces-blank/src/DeltaX.FAQ/wwwroot/favicon.svg",
+      "SourceId": "DetlaX.FAQ",
+      "SourceType": "Discovered",
+      "ContentRoot": "/workspaces/codespaces-blank/src/DeltaX.FAQ/wwwroot/",
+      "BasePath": "_content/DetlaX.FAQ",
+      "RelativePath": "favicon.svg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/favicon.svg"
+    },
+    {
+      "Identity": "/workspaces/codespaces-blank/src/DeltaX.FAQ/wwwroot/index.html",
+      "SourceId": "DetlaX.FAQ",
+      "SourceType": "Discovered",
+      "ContentRoot": "/workspaces/codespaces-blank/src/DeltaX.FAQ/wwwroot/",
+      "BasePath": "_content/DetlaX.FAQ",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/index.html"
+    }
+  ]
+}
